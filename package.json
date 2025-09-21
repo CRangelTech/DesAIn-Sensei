@@ -1,0 +1,16 @@
+{
+  "name": "solucion1",
+  "version": "1.0.0",
+  "description": "**Objetivo:**  \r Desarrollar un chatbot basado en intents que recomiende buenas prácticas de diseño UI/UX y accesibilidad, alineado con el temario oficial de la UNAM, para apoyar en la creación de prototipos de baja fidelidad.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.5.0"
+  }
+}
